@@ -36,7 +36,7 @@ TOPICS = [
     {"title": "宮古島で夕日のプロポーズを成功させるコツ｜日没時刻と雨の日の代替案",
      "category": "プロポーズ", "keywords": ["宮古島 プロポーズ 夕日", "宮古島 サンセット プロポーズ"],
      "spots": ["砂山ビーチ", "伊良部島"]},
-    {"title": "宮古島の与那覇前浜ビーチでサプライズ｜夕日とバルーンの演出アイデア",
+    {"title": "宮古島・前浜エリアのホテルでサプライズ｜夕日と客室装飾の組み合わせ",
      "category": "ビーチ演出", "keywords": ["宮古島 サプライズ", "与那覇前浜ビーチ サプライズ"],
      "spots": ["与那覇前浜ビーチ", "来間大橋"]},
     {"title": "宮古島の砂山ビーチで叶えるプロポーズ｜時間帯と準備のポイント",
@@ -117,7 +117,7 @@ TOPICS = [
     {"title": "宮古島の数字バルーン・文字バルーン活用術｜年齢と記念日を伝える装飾",
      "category": "装飾アイデア", "keywords": ["宮古島 数字バルーン", "宮古島 バルーン"],
      "spots": ["シギラビーチ", "与那覇前浜ビーチ"]},
-    {"title": "宮古島の屋外でバルーンを使うときの風・暑さ対策",
+    {"title": "宮古島で屋外演出をするなら｜バルーンではなくキャンドルを選ぶ理由",
      "category": "装飾アイデア", "keywords": ["宮古島 バルーン 屋外", "宮古島 ビーチ バルーン"],
      "spots": ["砂山ビーチ", "渡口の浜"]},
     {"title": "宮古島のホテルにバルーンは持ち込める？事前確認しておきたいポイント",
@@ -160,6 +160,8 @@ TOPICS = [
 
 SERVICE_LINKS = [
     ("ビーチプロポーズプラン（¥59,800）", SITE + "/beach-proposal/"),
+    ("ホテル客室のサプライズ装飾", SITE + "/hotel-surprise/"),
+    ("誕生日・記念日サプライズ", SITE + "/birthday-anniversary/"),
     ("ホテルサプライズ装飾", SITE + "/#service"),
     ("プロポーズ演出", SITE + "/#service"),
     ("記念日・誕生日サプライズ", SITE + "/#service"),
@@ -169,6 +171,7 @@ SERVICE_LINKS = [
 # 事実確認できない内容を書かせないための共通ルール
 RULES = (
     "【厳守ルール】\n"
+    "・ビーチ・プールサイドなど屋外ではバルーンは使わない（風で飛んだり割れたりするため）。屋外の演出はLEDキャンドルやライトの文字として書き、バルーンはホテル客室など屋内の装飾として書く\n"
     "・具体的な金額、割引率、件数、満足度などの数字は書かない。料金は『内容・規模・会場によって異なるため、LINEで無料見積もり』と案内する\n"
     "・『実際にあった事例』『お客様の声』を創作しない。事例風に書く場合は『たとえば〜という演出が考えられます』のように提案として書く\n"
     "・ホテルや施設との提携・公認・持ち込み可否を断定しない（『施設ごとに条件が異なるため事前確認が必要』と書く）\n"
@@ -262,7 +265,7 @@ def write_article(topic):
         + RULES + "\n"
         "出力は次のJSON形式のみ（前後に説明やコードブロック記号は不要）:\n"
         "{\n"
-        '  "body": "記事本文のHTML。h2,h3,p,ul,ol,liのみ使用。1300〜1800字。h1やタイトルの繰り返しは入れない",\n'
+        '  "body": "記事本文のHTML。h2,h3,p,ul,ol,liのみ使用。2000〜2600字。h1やタイトルの繰り返しは入れない",\n'
         '  "faq": [\n'
         '    {"q": "このテーマに関する具体的な質問1（宮古島を含める）", "a": "80〜150字の回答"},\n'
         '    {"q": "質問2", "a": "回答2"},\n'
@@ -270,7 +273,7 @@ def write_article(topic):
         "  ]\n"
         "}\n"
     )
-    text = api(prompt, 4500)
+    text = api(prompt, 6500)
     try:
         obj = json.loads(text)
         content = obj.get("body", "").strip()
@@ -439,6 +442,7 @@ def build_sitemap(posts):
     today = datetime.date.today().strftime("%Y-%m-%d")
     urls = [
         "<url><loc>" + SITE + "/</loc><lastmod>" + today + "</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>",
+        "<url><loc>" + SITE + "/hotel-surprise/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>", "<url><loc>" + SITE + "/proposal/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>", "<url><loc>" + SITE + "/birthday-anniversary/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>",
         "<url><loc>" + SITE + "/beach-proposal/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
         "<url><loc>" + SITE + "/blog/</loc><lastmod>" + today + "</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>",
     ]
