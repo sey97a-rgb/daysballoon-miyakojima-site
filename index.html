@@ -82,6 +82,9 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {"@type": "Question", "name": "宮古島で人気の時間帯は？", "acceptedAnswer": {"@type": "Answer", "text": "夕食で外出している間に設置し、戻ったときにお披露目する流れが一番人気です。宮古島は日没が遅く、冬でも18時半ごろ、夏は19時半すぎまで明るいので、ディナーの時間に合わせやすいのが特徴です。"}},
+{"@type": "Question", "name": "台風や天気の影響は？", "acceptedAnswer": {"@type": "Answer", "text": "客室の装飾は天気に左右されません。屋外の演出は風と天気しだいのため、台風が近いときは客室での演出に切り替えるご提案をしています。"}},
+{"@type": "Question", "name": "伊良部島や来間島のホテルも頼める？", "acceptedAnswer": {"@type": "Answer", "text": "対応しています。島内でも移動に時間がかかる場所は、設置時間を早めに決めておくとスムーズです。"}},
     {"@type": "Question", "name": "宮古島のビーチプロポーズの料金はいくらですか？", "acceptedAnswer": {"@type": "Answer", "text": "演出料金は税込59,800円で、出張費・設置費・撤去費が含まれます。花束は別料金で、生花の薔薇12本10,600円から承ります。演出と24本の花束の組み合わせは80,000円です。"}},
 {"@type": "Question", "name": "雨や強風の日はどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "前日17時に天候を判断し、雨や強風の場合は追加料金なしでホテル客室でのプロポーズ演出に切り替えます。中止になって費用だけかかる、ということはありません。"}},
 {"@type": "Question", "name": "ビーチプロポーズは何時ごろがおすすめですか？", "acceptedAnswer": {"@type": "Answer", "text": "日没の30分前に始めるのがおすすめです。宮古島の日没は冬が18時半ごろ、夏は19時半すぎが目安です。日没後の暗いビーチでもLEDキャンドルが映えるため設営できます。"}},
@@ -1830,10 +1833,11 @@
 
 <!-- HEADER -->
 <header id="header">
-  <a href="#" class="logo">DAYS<span class="accent">Balloon</span></a>
+  <a href="/" class="logo">DAYS<span class="accent">Balloon</span></a>
   <nav>
     <ul>
       <li><a href="#beach">Beach</a></li>
+      <li><a href="#area">Area</a></li>
       <li><a href="#philosophy">Philosophy</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#service">Service</a></li>
@@ -2010,10 +2014,10 @@
   <div class="about-inner">
     <div class="about-header">
       <div>
-        <h2 class="section-title-en"><em>About Us</em></h2>
-        <p class="section-title-jp">私たちについて</p>
+        <p class="section-title-en" aria-hidden="true"><em>About Us</em></p>
+        <h2 class="section-title-jp">宮古島のバルーン装飾・サプライズ専門店</h2>
       </div>
-      <a href="#" class="see-all">See All</a>
+      <a href="#gallery" class="see-all">See All</a>
     </div>
 
     <p class="about-intro">
@@ -2050,8 +2054,8 @@
 <!-- 写真スライドセクション -->
 <section class="gallery-slider reveal">
   <div class="slider-header">
-    <h2 class="section-title-en"><em>Gallery</em></h2>
-    <p class="section-title-jp">装飾実例ギャラリー</p>
+    <p class="section-title-en" aria-hidden="true"><em>Gallery</em></p>
+    <h2 class="section-title-jp">宮古島のバルーン装飾の実例</h2>
     <p class="slider-sub">宮古島のバルーンサプライズ・プロポーズ・記念日装飾の実例</p>
   </div>
 
@@ -2217,8 +2221,8 @@
   <div class="service-inner">
     <div class="service-header">
       <div>
-        <h2 class="section-title-en"><em>Service</em></h2>
-        <p class="section-title-jp">事業内容</p>
+        <p class="section-title-en" aria-hidden="true"><em>Service</em></p>
+        <h2 class="section-title-jp">宮古島で頼めるサービス</h2>
       </div>
       <p class="service-tagline">
         ホテルサプライズを中心に、<span class="em">幅広い装飾</span>を展開
@@ -2226,7 +2230,7 @@
     </div>
 
     <div class="service-cards">
-      <a href="#" class="svc-card">
+      <a href="/hotel-surprise/" class="svc-card">
         <div class="svc-card-image">
           <img src="photo_019.jpg" alt="宮古島ホテルサプライズ装飾">
         </div>
@@ -2241,7 +2245,7 @@
         </div>
       </a>
 
-      <a href="#" class="svc-card">
+      <a href="/proposal/" class="svc-card">
         <div class="svc-card-image">
           <img src="photo_015.jpg" alt="宮古島プロポーズ演出">
         </div>
@@ -2256,7 +2260,7 @@
         </div>
       </a>
 
-      <a href="#" class="svc-card">
+      <a href="#contact" class="svc-card">
         <div class="svc-card-image">
           <img src="photo_010.jpg" alt="リゾートウェディング装飾">
         </div>
@@ -2271,7 +2275,7 @@
         </div>
       </a>
 
-      <a href="#" class="svc-card">
+      <a href="/birthday-anniversary/" class="svc-card">
         <div class="svc-card-image">
           <img src="photo_020.jpg" alt="記念日・誕生日サプライズ">
         </div>
@@ -2286,7 +2290,7 @@
         </div>
       </a>
 
-      <a href="#" class="svc-card">
+      <a href="#contact" class="svc-card">
         <div class="svc-card-image">
           <img src="photo_001.jpg" alt="店舗・イベント装飾">
         </div>
@@ -2301,7 +2305,7 @@
         </div>
       </a>
 
-      <a href="#" class="svc-card">
+      <a href="#contact" class="svc-card">
         <div class="svc-card-image">
           <img src="photo_005.jpg" alt="オーダーメイド装飾">
         </div>
@@ -2323,14 +2327,14 @@
 <section class="voice reveal">
   <div class="voice-grid">
     <div class="voice-left">
-      <h2 class="section-title-en"><em>Our Voice</em></h2>
-      <p class="section-title-jp">DAYSBalloonを支える人たち</p>
+      <p class="section-title-en" aria-hidden="true"><em>Our Voice</em></p>
+      <h2 class="section-title-jp">装飾を担当するスタッフ</h2>
       <h3 class="lead-heading">
         想いを込めた装飾の裏には、<br>
         小さなチームの大きな情熱があります。
       </h3>
       <p>お客様の「忘れられない一日」を支える、DAYSBalloon宮古島スタッフたちの想い。一人ひとりが、装飾のプロフェッショナルとして、毎日のお客様と向き合っています。</p>
-      <a href="#" class="see-all">See All</a>
+      <a href="#service" class="see-all">See All</a>
     </div>
 
     <div class="voice-cards">
@@ -2383,8 +2387,8 @@
   <div class="latest-blog-inner">
     <div class="latest-blog-header">
       <div>
-        <h2 class="section-title-en"><em>Blog</em></h2>
-        <p class="section-title-jp">最新の記事</p>
+        <p class="section-title-en" aria-hidden="true"><em>Blog</em></p>
+        <h2 class="section-title-jp">宮古島のサプライズ・プロポーズ情報</h2>
       </div>
       <a href="/blog/" class="see-all" style="display:inline-block; padding:0.7rem 1.8rem; background:#C9A961; color:#fff; text-decoration:none; border-radius:4px; font-size:0.85rem; letter-spacing:0.05em; white-space:nowrap;">記事を見る</a>
     </div>
@@ -2402,10 +2406,47 @@
 </section>
 
 <!-- FAQ -->
+
+<!-- 島ごとの対応エリア -->
+<section class="area-guide" id="area" aria-labelledby="area-title">
+  <div class="area-inner">
+    <p class="section-title-en" aria-hidden="true"><em>Area</em></p>
+    <h2 id="area-title" class="section-title-jp">宮古島の対応エリアと、よくある段取り</h2>
+    <p class="area-lead">宮古島は、記念日旅行やハネムーン、家族旅行で訪れる方がとても多い島です。旅行中は相手と一緒にいる時間が長く、サプライズの準備を隠すのが難しいため、「外出している間に、部屋に戻ったら完成している」という流れが選ばれています。</p>
+    <ul class="area-list">
+      <li><b>平良（市街地）</b><span>市街地のホテルやコンドミニアムは、移動が短く夕方の時間帯でも組みやすいエリアです。</span></li>
+      <li><b>前浜・与那覇エリア</b><span>大型リゾートが集まる西海岸。夕日の時間に合わせた客室装飾のご相談が多いエリアです。</span></li>
+      <li><b>上野・シギラエリア</b><span>南海岸のリゾートエリア。ヴィラタイプのお部屋でも装飾できます。</span></li>
+      <li><b>伊良部島・下地島</b><span>伊良部大橋の先のエリア。移動時間がかかるため、早めのご相談をおすすめしています。</span></li>
+      <li><b>来間島・池間島・城辺</b><span>橋でつながる離島や東側のヴィラも対応します。場所によって時間帯をご相談します。</span></li>
+    </ul>
+      <details class="area-q"><summary>宮古島で人気の時間帯は？</summary><p>夕食で外出している間に設置し、戻ったときにお披露目する流れが一番人気です。宮古島は日没が遅く、冬でも18時半ごろ、夏は19時半すぎまで明るいので、ディナーの時間に合わせやすいのが特徴です。</p></details>
+      <details class="area-q"><summary>台風や天気の影響は？</summary><p>客室の装飾は天気に左右されません。屋外の演出は風と天気しだいのため、台風が近いときは客室での演出に切り替えるご提案をしています。</p></details>
+      <details class="area-q"><summary>伊良部島や来間島のホテルも頼める？</summary><p>対応しています。島内でも移動に時間がかかる場所は、設置時間を早めに決めておくとスムーズです。</p></details>
+    <p class="area-links"><a href="/hotel-surprise/">ホテル客室のサプライズ装飾</a> ／ <a href="/proposal/">プロポーズ演出</a> ／ <a href="/birthday-anniversary/">誕生日・記念日</a> ／ <a href="/beach-proposal/">ビーチプロポーズ</a></p>
+  </div>
+</section>
+<style>
+  .area-guide { padding: 80px 20px; background: #FBF8F3; }
+  .area-inner { max-width: 880px; margin: 0 auto; }
+  .area-guide .section-title-jp { font-size: 1.35rem; letter-spacing: .08em; margin: 6px 0 18px; color: #2a2a2a; }
+  .area-lead { line-height: 2; margin-bottom: 22px; }
+  .area-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 26px; padding: 0; }
+  .area-list li { background: #fff; border: 1px solid rgba(168,137,71,.25); border-radius: 10px; padding: 14px 16px; }
+  .area-list b { display: block; font-weight: 500; margin-bottom: 4px; color: #1B6F8C; }
+  .area-list span { font-size: .88rem; line-height: 1.8; color: #555; }
+  .area-q { background: #fff; border: 1px solid rgba(27,111,140,.14); border-radius: 10px; margin-bottom: 10px; }
+  .area-q summary { cursor: pointer; padding: 16px 18px; font-weight: 500; }
+  .area-q p { padding: 0 18px 16px; font-size: .92rem; line-height: 1.9; color: #555; }
+  .area-links { margin-top: 18px; font-size: .9rem; line-height: 2; }
+  .area-links a { color: #A88947; }
+  @media (max-width: 768px) { .area-list { grid-template-columns: 1fr; } .area-guide { padding: 56px 18px; } }
+</style>
+
 <section class="faq reveal" id="faq">
   <div class="faq-inner">
-    <h2 class="section-title-en"><em>FAQ</em></h2>
-    <p class="section-title-jp">よくあるご質問</p>
+    <p class="section-title-en" aria-hidden="true"><em>FAQ</em></p>
+    <h2 class="section-title-jp">宮古島のバルーン装飾 よくあるご質問</h2>
     <div class="faq-list">
       <details class="faq-item">
         <summary>宮古島のビーチプロポーズの料金はいくらですか？</summary>
@@ -2478,8 +2519,8 @@
 <!-- CONTACT -->
 <section class="contact reveal" id="contact">
   <div class="contact-inner">
-    <h2 class="section-title-en"><em>Contact</em></h2>
-    <p class="section-title-jp">お問い合わせ</p>
+    <p class="section-title-en" aria-hidden="true"><em>Contact</em></p>
+    <h2 class="section-title-jp">ご予約・お問い合わせ</h2>
     <h3 class="lead-heading">
       あなたの大切な一日を、<br>
       ご相談ください。
@@ -2526,8 +2567,8 @@
 <section class="company reveal" id="company">
   <div class="company-inner">
     <div class="section-header-center">
-      <h2 class="section-title-en"><em>Company</em></h2>
-      <p class="section-title-jp">会社概要</p>
+      <p class="section-title-en" aria-hidden="true"><em>Company</em></p>
+      <h2 class="section-title-jp">運営会社</h2>
     </div>
 
     <div class="company-table-wrap">
