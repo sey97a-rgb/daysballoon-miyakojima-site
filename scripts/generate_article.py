@@ -432,6 +432,9 @@ def build_sitemap(posts):
         "<url><loc>" + SITE + "/</loc><lastmod>" + today + "</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>",
         "<url><loc>" + SITE + "/hotel-surprise/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>", "<url><loc>" + SITE + "/proposal/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>", "<url><loc>" + SITE + "/birthday-anniversary/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>",
         "<url><loc>" + SITE + "/en/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>",
+        "<url><loc>" + SITE + "/zh/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>",
+        "<url><loc>" + SITE + "/zh-tw/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>",
+        "<url><loc>" + SITE + "/ko/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>",
         "<url><loc>" + SITE + "/beach-proposal/</loc><lastmod>" + today + "</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>",
         "<url><loc>" + SITE + "/blog/</loc><lastmod>" + today + "</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>",
     ]
